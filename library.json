@@ -1,0 +1,31 @@
+{
+  "name": "CortexCapsuleProvisioning",
+  "version": "0.1.0",
+  "description": "Reusable ESP32 Wi-Fi provisioning and Cortex Capsule pairing library",
+  "keywords": [
+    "esp32",
+    "wifi",
+    "provisioning",
+    "cortex-capsule",
+    "captivate-portal",
+    "pairing"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Cortex-Capsule/cortex-capsule-provisioning.git"
+  },
+  "authors": [
+    {
+      "name": "Cortex Capsule"
+    }
+  ],
+  "frameworks": [
+    "arduino"
+  ],
+  "platforms": [
+    "espressif32"
+  ],
+  "dependencies": {
+    "bblanchon/ArduinoJson": "^7"
+  }
+}
